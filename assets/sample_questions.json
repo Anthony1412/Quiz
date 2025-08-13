@@ -1,0 +1,22 @@
+[
+  {
+    "id": "id_sample1",
+    "q": "I am the largest planet in our solar system. Who am I?",
+    "clues": [
+      {"text": "I have a Great Red Spot", "points": 15},
+      {"text": "I am a gas giant", "points": 10},
+      {"text": "I am named after the king of the Roman gods", "points": 5}
+    ],
+    "answer": "jupiter"
+  },
+  {
+    "id": "id_sample2",
+    "q": "I power most smartphones. Name the component.",
+    "clues": [
+      {"text": "I store energy chemically", "points": 15},
+      {"text": "I can be Li-ion or LiPo", "points": 10},
+      {"text": "Im often measured in mAh", "points": 5}
+    ],
+    "answer": "battery"
+  }
+]

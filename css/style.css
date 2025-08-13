@@ -1,0 +1,137 @@
+:root {
+  --bg: #0f1724;
+  --card: rgba(255, 255, 255, 0.04);
+  --accent: #0ea5a9;
+  --accent2: #15d4d8;
+  --muted: #94a3b8;
+  --danger: #ff7b7b;
+  --radius: 14px;
+}
+
+html, body {
+  height: 100%;
+  margin: 0;
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: radial-gradient(circle at top left, #06142a, #020a17);
+  color: #e6eef6;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 28px auto;
+  padding: 20px;
+}
+
+.card {
+  background: var(--card);
+  border-radius: var(--radius);
+  padding: 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+  backdrop-filter: blur(8px);
+  animation: fadeIn 0.3s ease-in;
+}
+
+h1, h2 {
+  margin: 0 0 14px;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--accent2);
+  text-shadow: 0 0 6px rgba(14,165,169,0.6);
+}
+
+.row {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+button {
+  background: linear-gradient(135deg, var(--accent), var(--accent2));
+  border: none;
+  padding: 8px 14px;
+  border-radius: var(--radius);
+  color: #022;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(14,165,169,0.4);
+}
+button.ghost {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.08);
+  color: var(--muted);
+}
+button.danger {
+  color: var(--danger);
+  border-color: var(--danger);
+}
+
+input, select, textarea {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid rgba(255,255,255,0.08);
+  color: inherit;
+  padding: 8px;
+  border-radius: var(--radius);
+  outline: none;
+}
+input:focus, select:focus, textarea:focus {
+  border-color: var(--accent2);
+  box-shadow: 0 0 4px var(--accent2);
+}
+
+.clue {
+  background: rgba(255,255,255,0.03);
+  padding: 10px;
+  border-radius: var(--radius);
+  margin-top: 8px;
+  transition: background 0.3s ease;
+}
+.clue.revealed {
+  background: rgba(14,165,169,0.08);
+}
+
+.small {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.danger {
+  color: var(--danger);
+}
+
+.space {
+  flex: 1;
+}
+
+.center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+th, td {
+  padding: 8px;
+  text-align: left;
+  border-bottom: 1px solid rgba(255,255,255,0.04);
+}
+
+footer {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 10px;
+  text-align: center;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
